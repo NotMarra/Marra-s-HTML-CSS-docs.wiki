@@ -1,4 +1,4 @@
-## HOME
+## Home
 
 Now here is a list of what you can find here:
 
@@ -19,3 +19,23 @@ https://rawcdn.githack.com/NotMarra/Marra-s-HTML-CSS-docs/bb48a1f1422612847af50a
 `
 https://rawcdn.githack.com/NotMarra/Marra-s-HTML-CSS-docs/bb48a1f1422612847af50ae698999f866529bb63/main.js
 `
+
+
+## Variable overrides
+
+Current variables:
+
+    --primary
+    --light
+    --dark
+
+How to change it?
+
+Simply add this to your css file and replace colors
+```
+:root {
+    --primary: #0390fc;
+    --light: #EEEEEE;
+    --dark: #212121;
+}
+```
