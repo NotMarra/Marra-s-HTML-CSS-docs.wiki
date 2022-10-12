@@ -1,4 +1,4 @@
-## Welcome to the Marra-s-HTML-CSS-docs wiki!
+## HOME
 
 Now here is a list of what you can find here:
 * Navbar
