@@ -2,8 +2,8 @@
 
 
 ```
-<nav>
-   <div class="container">
+<div class="navbar">
+   <div class="cont">
       <h1>Navbar</h1>
       <div class="menu">
          <a href="#" class="active">Home</a>
@@ -17,5 +17,5 @@
          <span></span>
       </button>
    </div>
-</nav>
+</div>
 ```
