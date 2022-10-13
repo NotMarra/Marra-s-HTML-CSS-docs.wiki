@@ -1,6 +1,5 @@
-# Navbars
+# 1. Type
 
-1. type
 
 ```
 <nav>
