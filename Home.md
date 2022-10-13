@@ -14,13 +14,13 @@ How to import? Its easy!
 1. Link css to head 
 
 `
-https://rawcdn.githack.com/NotMarra/Marra-s-HTML-CSS-docs/bb48a1f1422612847af50ae698999f866529bb63/main.css
+https://raw.githack.com/NotMarra/Marra-s-HTML-CSS-docs/main/main.css
 `
 
 2. Add to bottom of body part this javascript (note: if you add it to head, it may do not work)
  
 `
-https://rawcdn.githack.com/NotMarra/Marra-s-HTML-CSS-docs/bb48a1f1422612847af50ae698999f866529bb63/main.js
+https://raw.githack.com/NotMarra/Marra-s-HTML-CSS-docs/main/main.js
 `
 
 
